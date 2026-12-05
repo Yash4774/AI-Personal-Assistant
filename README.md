@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="static/logo.png" alt="AI Personal Assistant Logo" width="120" height="120" />
+  <img src="AIPERSONALASSISTANT/static/logo.png" alt="AI Personal Assistant Logo" width="120" height="120" />
   <h1>🤖 AI Personal Assistant</h1>
   <p>A fast, clean web-based personal assistant powered by <strong>Flask</strong> and <strong>Groq API</strong> for instant Q&A and email summarization.</p>
 
@@ -11,8 +11,6 @@
     <img src="https://shields.io" alt="CSS3" />
   </p>
 </div>
-
----
 
 ## ✨ Features
 
@@ -76,5 +74,4 @@ Open your browser and navigate to **`http://127.0.0.1:5000`**.
 | **Frontend** | HTML5, CSS3, JavaScript (Fetch API) |
 | **Environment** | `python-dotenv` |
 
----
-
+----
