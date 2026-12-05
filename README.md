@@ -1,16 +1,16 @@
 <div align="center">
-  <img src="AIPERSONALASSISTANT/static/logo.png" alt="AI Personal Assistant Logo" width="120" height="120" />
+  <img src="https://githubusercontent.com" alt="AI Personal Assistant Logo" width="120" height="120" />
   <h1>🤖 AI Personal Assistant</h1>
   <p>A fast, clean web-based personal assistant powered by <strong>Flask</strong> and <strong>Groq API</strong> for instant Q&A and email summarization.</p>
 
   <p>
-    <img src="https://shields.io" alt="Python" />
-    <img src="https://shields.io" alt="Flask" />
-    <img src="https://shields.io" alt="Groq" />
-    <img src="https://shields.io" alt="HTML5" />
-    <img src="https://shields.io" alt="CSS3" />
+    <a href="https://skillicons.dev">
+      <img src="https://skillicons.dev" alt="Tech Stack Icons" />
+    </a>
   </p>
 </div>
+
+---
 
 ## ✨ Features
 
@@ -25,15 +25,16 @@
 
 ```text
 AI-Personal-Assistant/
-├── main.py                # Flask backend & Groq API integration
-├── .env                   # Environment variables (API key - ignored by Git)
-├── .gitignore             # Git ignore rules
-├── README.md              # Project documentation
-├── static/
-│   ├── style.css          # Custom dark theme styling
-│   └── logo.png           # App logo & favicon
-└── templates/
-    └── index.html         # Main web interface
+├── README.md
+└── AIPERSONALASSISTANT/
+    ├── main.py                # Flask backend & Groq API integration
+    ├── .env                   # Environment variables (API key - ignored by Git)
+    ├── .gitignore             # Git ignore rules
+    ├── static/
+    │   ├── style.css          # Custom dark theme styling
+    │   └── logo.png           # App logo & favicon
+    └── templates/
+        └── index.html         # Main web interface
 ```
 
 ---
@@ -43,7 +44,7 @@ AI-Personal-Assistant/
 ### 1. Clone the Repository
 ```bash
 git clone https://github.com
-cd AI-Personal-Assistant
+cd AI-Personal-Assistant/AIPERSONALASSISTANT
 ```
 
 ### 2. Install Dependencies
@@ -52,7 +53,7 @@ pip install flask python-dotenv openai
 ```
 
 ### 3. Configure Your Environment Variables
-Create a `.env` file in the root directory and add your Groq API key:
+Create a `.env` file inside the `AIPERSONALASSISTANT` folder and add your Groq API key:
 ```env
 OPENAI_API_KEY=gsk_your_actual_groq_api_key_here
 ```
@@ -73,5 +74,3 @@ Open your browser and navigate to **`http://127.0.0.1:5000`**.
 | **AI Engine** | Groq Cloud API (`openai/gpt-oss-20b`) |
 | **Frontend** | HTML5, CSS3, JavaScript (Fetch API) |
 | **Environment** | `python-dotenv` |
-
-----
